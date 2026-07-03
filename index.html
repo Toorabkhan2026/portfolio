@@ -1,11 +1,265 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Toorab Khan | Portfolio</title>
+
+<style>
+/* =======================
+   GLOBAL STYLES
+======================= */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+/* =======================
+   HEADER
+======================= */
+header {
+  background: linear-gradient(135deg, #1e3a8a, #0ea5e9);
+  text-align: center;
+  padding: 60px 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 42px;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.contact span {
+  display: block;
+  margin: 5px 0;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #fff;
+  color: #000;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* =======================
+   SECTIONS
+======================= */
+.section {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #111827;
+  border-radius: 12px;
+}
+
+h2 {
+  border-left: 5px solid #38bdf8;
+  padding-left: 10px;
+}
+
+/* =======================
+   GRID (SKILLS / PROJECTS)
+======================= */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.grid div {
+  background: #1f2937;
+  padding: 10px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+/* =======================
+   CARDS
+======================= */
+.card, .project {
+  background: #1f2937;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+
+/* =======================
+   FORM
+======================= */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+}
+
+button {
+  background: #38bdf8;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* =======================
+   FOOTER
+======================= */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #000;
+}
+</style>
 </head>
+
 <body>
-    <h1>This is toorab portpolio</h1>
+
+<!-- HEADER -->
+<header>
+  <h1>Toorab Khan</h1>
+  <p>PhD (Computer Science) | Data Analyst | IT & Network Specialist</p>
+
+  <div class="contact">
+    <span>📞 0300-9389763</span>
+    <span>📧 toorabkhan@gmail.com</span>
+    <span>📍 Quetta, Pakistan</span>
+  </div>
+
+  <a class="btn" href="#contact">Contact Me</a>
+</header>
+
+<!-- ABOUT -->
+<section class="section">
+  <h2>About Me</h2>
+  <p>
+    Computer Science researcher and IT professional with expertise in data analytics, network systems, 
+    and education management. Skilled in Python, SQL, Power BI, Tableau, and web development. 
+    Currently pursuing PhD in Computer Science with research in data-driven public health analytics.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section class="section">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div>Python</div>
+    <div>SQL</div>
+    <div>Power BI</div>
+    <div>Excel</div>
+    <div>Tableau</div>
+    <div>HTML</div>
+    <div>CSS</div>
+    <div>JavaScript</div>
+    <div>PHP Laravel</div>
+    <div>Networking (CCNA)</div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section">
+  <h2>Experience</h2>
+
+  <div class="card">
+    <h3>IT Teacher</h3>
+    <p>Govt. Boys High School (2013 - Present)</p>
+    <ul>
+      <li>EMIS system management</li>
+      <li>IT support and training</li>
+      <li>Network & Wi-Fi administration</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Network Administrator</h3>
+    <p>College of Design Quetta (2011 - 2015)</p>
+    <ul>
+      <li>Network troubleshooting</li>
+      <li>System security management</li>
+      <li>Printer & file sharing setup</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>IT Officer</h3>
+    <p>Kidney Center Hospital (2009 - 2011)</p>
+    <ul>
+      <li>Hospital IT systems maintenance</li>
+      <li>Web development support</li>
+    </ul>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section">
+  <h2>Projects</h2>
+
+  <div class="grid">
+    <div class="project">
+      <h4>Power BI Dashboard</h4>
+      <p>E-commerce KPI analysis</p>
+    </div>
+
+    <div class="project">
+      <h4>Customer Analysis</h4>
+      <p>Data visualization project</p>
+    </div>
+
+    <div class="project">
+      <h4>Polio Research</h4>
+      <p>Pakistan health data analysis</p>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="section">
+  <h2>Certifications</h2>
+  <ul>
+    <li>Data Analyst Certification (2025)</li>
+    <li>CCNA Cisco Certified (2009)</li>
+    <li>Web Development Training (EU/GIZ)</li>
+  </ul>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <h2>Contact</h2>
+
+  <form onsubmit="submitForm(event)">
+    <input type="text" placeholder="Your Name" required />
+    <input type="email" placeholder="Your Email" required />
+    <textarea rows="5" placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Toorab Khan | Portfolio Website</p>
+</footer>
+
+<script>
+function submitForm(e){
+  e.preventDefault();
+  alert("Message sent successfully!");
+}
+</script>
+
 </body>
 </html>
